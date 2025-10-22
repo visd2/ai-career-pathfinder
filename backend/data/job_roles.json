@@ -1,0 +1,62 @@
+[
+  {
+    "role": "Data Scientist",
+    "required_skills": ["Python", "Machine Learning", "Deep Learning", "SQL", "Pandas", "NumPy", "Statistics", "R", "Data Analysis", "Data Visualization", "Matplotlib", "Seaborn", "TensorFlow", "PyTorch", "Communication", "Problem Solving"],
+    "industry_growth": 0.25,
+    "avg_salary": 12
+  },
+  {
+    "role": "AI Engineer",
+    "required_skills": ["Python", "Deep Learning", "TensorFlow", "PyTorch", "Keras", "NLP", "Computer Vision", "ML Ops", "Data Analysis", "Communication", "Problem Solving"],
+    "industry_growth": 0.3,
+    "avg_salary": 15
+  },
+  {
+    "role": "Web Developer",
+    "required_skills": ["HTML", "CSS", "JavaScript", "React", "Node.js", "Vue.js", "Angular", "Frontend", "Backend", "Full Stack", "Communication", "Problem Solving"],
+    "industry_growth": 0.2,
+    "avg_salary": 8
+  },
+  {
+    "role": "Marketing Specialist",
+    "required_skills": ["SEO", "Content Creation", "Social Media Marketing", "Email Marketing", "Digital Marketing", "Google Analytics", "Advertising", "Branding", "Copywriting", "Campaign Management", "Communication", "Creativity"],
+    "industry_growth": 0.15,
+    "avg_salary": 6
+  },
+  {
+    "role": "Graphic Designer",
+    "required_skills": ["Photoshop", "Illustrator", "Figma", "Adobe XD", "Creativity", "UI Design", "UX Design", "Typography", "Wireframing", "Prototyping", "Communication"],
+    "industry_growth": 0.18,
+    "avg_salary": 5
+  },
+  {
+    "role": "Business Analyst",
+    "required_skills": ["Excel", "SQL", "Power BI", "Data Analysis", "Business Strategy", "Requirement Gathering", "Communication", "Problem Solving", "Documentation", "Process Improvement"],
+    "industry_growth": 0.22,
+    "avg_salary": 10
+  },
+  {
+    "role": "Product Manager",
+    "required_skills": ["Project Management", "Agile", "Scrum", "Roadmap Planning", "Market Research", "Stakeholder Management", "Problem Solving", "Leadership", "Business Analysis", "Communication"],
+    "industry_growth": 0.28,
+    "avg_salary": 14
+  },
+  {
+    "role": "HR Specialist",
+    "required_skills": ["Recruitment", "Employee Relations", "Payroll", "Onboarding", "HR Policies", "Communication", "Teamwork", "Problem Solving"],
+    "industry_growth": 0.12,
+    "avg_salary": 6
+  },
+  {
+    "role": "Finance Analyst",
+    "required_skills": ["Excel", "Financial Analysis", "Accounting", "SQL", "Power BI", "Budgeting", "Forecasting", "Communication", "Problem Solving"],
+    "industry_growth": 0.2,
+    "avg_salary": 11
+  },
+  {
+    "role": "Content Writer",
+    "required_skills": ["Copywriting", "SEO", "Blog Writing", "Content Creation", "Editing", "Creativity", "Communication"],
+    "industry_growth": 0.15,
+    "avg_salary": 5
+  }
+]
